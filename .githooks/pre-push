@@ -1,0 +1,10 @@
+#!/bin/sh
+# Blocks pushes with non-noreply author/committer emails, using push-email-guard
+# from the team's tools project, checked out next to this repo.
+guard="$(git rev-parse --show-toplevel)/../config-audit-tools/tools/push-email-guard/push-email-guard"
+if [ ! -f "$guard" ]; then
+    echo "pre-push: $guard not found." >&2
+    echo "Clone it next to this repo: git clone https://github.com/atg06/config-audit-tools.git" >&2
+    exit 1
+fi
+exec sh "$guard" pre-push "$@"

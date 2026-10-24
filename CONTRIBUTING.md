@@ -14,7 +14,7 @@ Thanks for helping. This project collects Claude skills for defensive security w
 ```sh
 git clone https://github.com/atg06/security-skills.git
 cd security-skills
-git config core.hooksPath .githooks   # secret and personal-email check on commit
+git config core.hooksPath .githooks   # secret check on commit; email check on push (needs ../config-audit-tools)
 ```
 
 ## Adding a skill (`skills/<name>/`)

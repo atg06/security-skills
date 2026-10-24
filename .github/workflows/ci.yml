@@ -17,8 +17,10 @@ jobs:
           persist-credentials: false
       - name: Check skill format
         run: sh tests/check-skills.sh
-      - name: Check hook parses
-        run: bash -n .githooks/pre-commit
+      - name: Check hooks parse
+        run: |
+          bash -n .githooks/pre-commit
+          sh -n .githooks/pre-push
 
   secret-scan:
     runs-on: ubuntu-latest
