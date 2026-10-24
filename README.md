@@ -1,0 +1,36 @@
+# security-skills
+
+Claude skills for everyday defensive security work. Each skill is one `SKILL.md` that tells Claude how to do one job well, plus a worked `example.md`.
+
+| Skill | Use it to |
+|-------|-----------|
+| [scorecard-remediation](skills/scorecard-remediation/) | Turn OpenSSF Scorecard results into a prioritized fix plan |
+| [actions-oidc-migration](skills/actions-oidc-migration/) | Move GitHub Actions from stored AWS/GCP/Azure keys to OIDC |
+| [security-txt](skills/security-txt/) | Write or audit an RFC 9116 `security.txt` |
+| [leaked-secret-response](skills/leaked-secret-response/) | Respond to a leaked credential: rotate first, scope exposure, optional history rewrite, incident note |
+
+## Install
+
+Copy the skill folders you want into your Claude Code skills directory:
+
+```sh
+git clone https://github.com/atg06/security-skills.git
+mkdir -p ~/.claude/skills
+cp -r security-skills/skills/security-txt ~/.claude/skills/
+```
+
+Or into one project only: `.claude/skills/` inside that project. Read a skill before installing it; skills are instructions that Claude will follow.
+
+## Quality rules
+
+- One skill, one job, about 150 lines at most.
+- Claims are checked against primary sources (official docs, RFCs, source code). Anything that could not be verified is marked in the skill.
+- Skills never ask for, print or use secrets.
+
+`sh tests/check-skills.sh` checks the format; CI runs it and a gitleaks secret scan.
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems privately, see [SECURITY.md](SECURITY.md).
+
+MIT licensed, see [LICENSE](LICENSE).

@@ -1,0 +1,39 @@
+name: Skill idea
+description: Propose a new Claude skill for skills/, or a change to an existing one.
+title: "[skill idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A skill is one `SKILL.md` (frontmatter `name` and `description`) plus an `example.md`, one job, about 150 lines at most. See `CONTRIBUTING.md`.
+  - type: textarea
+    id: task
+    attributes:
+      label: Task the skill helps with
+      description: What does the user ask Claude to do? Give one or two example prompts.
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When to use it, and when not
+      description: Draft the trigger for the `description` field, and name nearby tasks it should not handle.
+    validations:
+      required: true
+  - type: textarea
+    id: existing
+    attributes:
+      label: Existing skills or docs
+      description: Which skills in this repo or elsewhere did you check? Link the official docs or standards the skill would follow.
+    validations:
+      required: true
+  - type: checkboxes
+    id: defensive
+    attributes:
+      label: Defensive use
+      options:
+        - label: The skill is for defending systems the user owns or is allowed to test. Its main use is not attacking systems without permission.
+          required: true
+        - label: The proposal and examples contain no secrets or personal data.
+          required: true
