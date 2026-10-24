@@ -8,6 +8,8 @@ Claude skills for everyday defensive security work. Each skill is one `SKILL.md`
 | [actions-oidc-migration](skills/actions-oidc-migration/) | Move GitHub Actions from stored AWS/GCP/Azure keys to OIDC |
 | [security-txt](skills/security-txt/) | Write or audit an RFC 9116 `security.txt` |
 | [leaked-secret-response](skills/leaked-secret-response/) | Respond to a leaked credential: rotate first, scope exposure, optional history rewrite, incident note |
+| [suspicious-file-triage](skills/suspicious-file-triage/) | Static, never-execute triage of a suspicious file: hash, real type, hash-only lookup, strings, PE/Office/PDF checks, YARA, triage note |
+| [phishing-email-triage](skills/phishing-email-triage/) | Safely triage a reported suspicious email: raw headers, SPF/DKIM/DMARC alignment, lookalike domains, defanged URLs, actions, triage note |
 
 ## Install
 

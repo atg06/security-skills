@@ -1,0 +1,45 @@
+name: Bug report
+description: A skill gives wrong or outdated advice, or does not match its example or README.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Security problems** must go through private vulnerability reporting instead, see `SECURITY.md`.
+
+        Before you paste output, remove tokens, passwords, private hostnames and email addresses. Use placeholders such as `YOUR_TOKEN_HERE`.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: The folder name under `skills/`, or `repo` for tests, CI and docs.
+      placeholder: "security-txt"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: Quote the advice or step that is wrong, outdated or unclear, and say what you expected. Link the official docs if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt and result
+      description: The prompt you gave Claude and what it did, if the problem showed up in use.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The commit SHA or release you used.
+    validations:
+      required: true
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Checks
+      options:
+        - label: I removed secrets and personal data from this report.
+          required: true
