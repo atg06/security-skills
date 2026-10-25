@@ -6,6 +6,7 @@ Thanks for helping. This project collects Claude skills for defensive security w
 
 - Open an issue with the **Skill idea** form first, so we can agree on the scope (blank issues are turned off).
 - Security problems go through private vulnerability reporting, never a public issue. See [SECURITY.md](SECURITY.md).
+- Everyone taking part follows our [Code of Conduct](CODE_OF_CONDUCT.md) (Contributor Covenant 2.1). Report conduct problems privately, as described there.
 - Defensive use only. No skills whose main use is attacking systems without permission.
 - Never include secrets, tokens or personal data, even fake-looking ones. Use placeholders like `YOUR_API_KEY_HERE` and addresses at `example.com`.
 
