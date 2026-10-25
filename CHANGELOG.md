@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `payment-change-verification`: defensive procedure for bank-detail changes
+  and urgent payment requests (BEC, invoice redirection, vishing): hold,
+  out-of-band callback, dual approval, recall and reporting if money was sent.
+  Based on NCSC Ireland BEC guidance and FBI IC3 PSAs and brochure.
+
 ## [0.1.0] - Unreleased
 
 First release. The skills were first developed in a larger repository and moved here on 2026-10-24.
