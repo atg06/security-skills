@@ -13,6 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   and urgent payment requests (BEC, invoice redirection, vishing): hold,
   out-of-band callback, dual approval, recall and reporting if money was sent.
   Based on NCSC Ireland BEC guidance and FBI IC3 PSAs and brochure.
+- `compromised-mailbox-response`: ordered response to a taken-over Microsoft 365
+  mailbox (disable or reset, revoke sessions, remove MFA methods, app consents,
+  roles, forwarding and hidden inbox rules, logs, restore, incident note).
+  Based on Microsoft Learn guidance; pairs with `inbox-rule-audit` in
+  config-audit-tools.
 
 ## [0.1.0] - Unreleased
 

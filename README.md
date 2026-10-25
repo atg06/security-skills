@@ -11,6 +11,7 @@ Claude skills for everyday defensive security work. Each skill is one `SKILL.md`
 | [suspicious-file-triage](skills/suspicious-file-triage/) | Static, never-execute triage of a suspicious file: hash, real type, hash-only lookup, strings, PE/Office/PDF checks, YARA, triage note |
 | [phishing-email-triage](skills/phishing-email-triage/) | Safely triage a reported suspicious email: raw headers, SPF/DKIM/DMARC alignment, lookalike domains, defanged URLs, actions, triage note |
 | [payment-change-verification](skills/payment-change-verification/) | Verify a "new bank details" or urgent payment request before paying: red flags, callback to a known number, dual approval, first hours if money was sent, verification record |
+| [compromised-mailbox-response](skills/compromised-mailbox-response/) | Take back a hijacked Microsoft 365 mailbox in the right order: cut access, remove MFA methods/apps/roles/forwarding/hidden inbox rules, keep evidence, check logs, restore, incident note |
 
 ## Install
 
