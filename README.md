@@ -25,7 +25,7 @@ cp -r security-skills/skills/security-txt ~/.claude/skills/
 
 > **Install only from this GitHub repository.** We do not publish this anywhere else (no npm or PyPI account); a copy elsewhere is not ours.
 
-Or into one project only: `.claude/skills/` inside that project. Read a skill before installing it; skills are instructions that Claude will follow.
+All skills at once: `cp -r security-skills/skills/* ~/.claude/skills/`. Or into one project only: `.claude/skills/` inside that project. Read a skill before installing it; skills are instructions that Claude will follow.
 
 ## Quality rules
 

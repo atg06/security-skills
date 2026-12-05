@@ -1,6 +1,7 @@
 #!/bin/sh
 # Checks every skills/<name>/ folder: SKILL.md with frontmatter `name` (equal to
-# the folder name) and `description`, an example.md, and SKILL.md at most 160 lines ("about 150").
+# the folder name) and `description`, an example.md, SKILL.md at most 160 lines ("about 150"),
+# and a row in the README skill table.
 set -eu
 root=$(cd "$(dirname "$0")/.." && pwd)
 fail=0
@@ -17,6 +18,7 @@ for d in "$root"/skills/*/; do
     [ -f "$d/example.md" ] || { echo "FAIL $name: no example.md"; fail=1; }
     lines=$(wc -l < "$f")
     [ "$lines" -le 160 ] || { echo "FAIL $name: SKILL.md has $lines lines (max 160)"; fail=1; }
+    grep -Fq "| [$name](skills/$name/) |" "$root/README.md" || { echo "FAIL $name: not in the README skill table"; fail=1; }
     n_ok=$((n_ok + 1))
 done
 [ "$fail" -eq 0 ] && echo "ok: $n_ok skills checked"
